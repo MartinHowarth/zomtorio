@@ -33,7 +33,7 @@ data:extend({
     subgroup = "raw-resource",
     order = "z-zomtorio-a-corpse",
     stack_size = 100,
-    fuel_category = "chemical",
+    fuel_categories = {"chemical"},
     fuel_value = CORPSE_FUEL_MJ .. "MJ",
     -- spoil_ticks + spoil_to_trigger_result are set in corpse-spoilage.lua.
   },
@@ -45,7 +45,7 @@ data:extend({
     subgroup = "raw-resource",
     order = "z-zomtorio-b-kiln-dried-corpse",
     stack_size = 100,
-    fuel_category = "chemical",
+    fuel_categories = {"chemical"},
     fuel_value = KILN_DRIED_FUEL_MJ .. "MJ",
     -- No spoilage: a stable, stockpilable fuel that never reanimates.
   },
